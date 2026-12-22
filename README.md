@@ -279,11 +279,6 @@ mvn clean install
 4. Push to the branch: `git push origin feature/NewFeature`.
 5. Open a Pull Request.
 
-## 👨‍💻 Author
-
-**Your Name**  
-Java Backend Developer | Spring Boot | Microservices
-
 ## 🙏 Acknowledgments
 
 - Built with ❤️ using Java and Spring Boot.
